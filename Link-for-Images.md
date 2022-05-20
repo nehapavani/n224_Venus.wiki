@@ -1,1 +1,1 @@
-https://masksforsocialjust.wixsite.com/shopnow/shop
+[Helpful Link](https://masksforsocialjust.wixsite.com/shopnow/shop)
